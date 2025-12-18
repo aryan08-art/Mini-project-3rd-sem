@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0d0d1b, #181830);
+  color: white;
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  padding: 30px 20px;
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(12px);
+  border-right: 1px solid rgba(255,255,255,0.1);
+}
+
+.logo { font-size: 26px; margin-bottom: 40px; }
+.logo span { color: #6bb6ff; }
+
+.nav-links li {
+  margin: 15px 0;
+  padding: 10px;
+  list-style: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.nav-links li:hover,
+.nav-links .active {
+  background: rgba(255,255,255,0.1);
+}
+
+.version {
+  position: absolute;
+  bottom: 30px;
+  font-size: 12px;
+  opacity: 0.5;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 30px;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+/* UPLOAD SECTION */
+.upload-section {
+  background: rgba(255,255,255,0.06);
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.upload-box {
+  border: 2px dashed #6bb6ff;
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+.upload-box span { color: #6bb6ff; }
+
+/* BUTTON */
+.analyze-btn {
+  padding: 12px 20px;
+  background: linear-gradient(45deg, #6bb6ff, #8a68ff);
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.analyze-btn:hover { opacity: 0.8; }
+
+/* LOADING */
+.loading {
+  text-align: center;
+  margin-top: 30px;
+}
+.spinner {
+  width: 60px;
+  height: 60px;
+  border: 5px solid white;
+  border-top: 5px solid #6bb6ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: auto;
+}
+@keyframes spin { 100% { transform: rotate(360deg); } }
+
+/* GRID */
+.grid {
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* CARDS */
+.card,
+.score-card {
+  padding: 25px;
+  border-radius: 14px;
+  min-height: 200px;
+}
+
+.glass {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* SCORE CIRCLE */
+.circle {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  margin: auto;
+}
+
+.circle svg {
+  width: 160px;
+  height: 160px;
+  transform: rotate(-90deg);
+}
+
+circle {
+  fill: none;
+  stroke-width: 10;
+  stroke: rgba(255,255,255,0.08);
+}
+
+#scoreCircle {
+  stroke: #6bb6ff;
+  stroke-dasharray: 440;
+  stroke-dashoffset: 440;
+  transition: 1s ease;
+}
+
+.circle h2 {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 32px;
+  font-weight: 600;
+}
+
+/* DARK MODE */
+.dark body {
+  background: #ffffff;
+  color: black;
+}
+
+.hidden { display: none; }
+
+.screen {
+  display: block;
+}
+
+.hidden {
+  display: none !important;
+}
+

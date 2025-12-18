@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Resume Reviewer Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2 class="logo">Resume<span>AI</span></h2>
+
+    <ul class="nav-links">
+      <li class="active">🏠 Dashboard</li>
+      <li>📤 Upload Resume</li>
+      <li>📊 Reports</li>
+      <li>⚙️ Settings</li>
+      <li>❓ Help</li>
+    </ul>
+
+    <p class="version">v1.0.0</p>
+  </aside>
+
+  <!-- MAIN AREA -->
+<main class="main">
+
+  <!-- TOP NAV -->
+  <header class="top-nav">
+    <h1 id="pageTitle">AI Resume Reviewer</h1>
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <!-- DASHBOARD SCREEN -->
+  <section id="dashboardScreen" class="screen">
+    <h2>Welcome to ResumeAI Dashboard</h2>
+    <p>This is the main dashboard overview.</p>
+  </section>
+
+  <!-- UPLOAD SCREEN -->
+  <section id="uploadScreen" class="screen hidden">
+    <div class="upload-section">
+      <div class="upload-box" id="uploadBox">
+        <p>📂 Drag & Drop Resume or <span>click to upload</span></p>
+        <input type="file" id="fileInput" hidden accept=".pdf">
+      </div>
+      <button class="analyze-btn" id="analyzeBtn">Analyze Resume</button>
+    </div>
+
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>Analyzing your resume...</p>
+    </div>
+
+    <section id="result" class="result hidden">
+      <!-- (YOUR RESULT GRID GOES HERE — KEEP SAME CONTENT AS BEFORE) -->
+    </section>
+  </section>
+
+  <!-- REPORT SCREEN -->
+  <section id="reportScreen" class="screen hidden">
+    <h2>📊 Report Center</h2>
+    <p>Your report dashboard will appear here.</p>
+  </section>
+
+  <!-- HELP SCREEN -->
+  <section id="helpScreen" class="screen hidden">
+    <h2>❓ Help & Instructions</h2>
+    <p>Instructions on how to use the system.</p>
+  </section>
+
+</main>
+
+  
+       
+<script src="script.js"></script>
+</body>
+</html>
